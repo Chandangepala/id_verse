@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "766183452780",
+    "project_id": "id-verse",
+    "storage_bucket": "id-verse.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766183452780:android:ea25d0d7b942b9bf096849",
+        "android_client_info": {
+          "package_name": "com.basic.id_verse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdRE880gzFznIQK52ite872ju1oYO4EIE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
